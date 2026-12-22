@@ -1,0 +1,13 @@
+material,input_kg,recovery,optional,note
+Copper,1.2288,0.3,0,Physical separation only
+Aluminium,2.5856,0.341,0,"Physical 18.8% + precipitation 15.3%, assumed separate streams"
+Plastics,0.1792,0.97,0,
+Steel,0.1024,0.0,0,No recovery data
+Lithium,0.2437,0.722,0,Counted as element
+Fluorine,0.2832,0.893,0,Precipitation-stage value
+Iron,1.8668,0.906,1,Recovered as FePO4
+Phosphorus,1.0876,0.862333,1,Derived from iron recovery
+Oxygen,2.2474,0.862396,1,Derived from iron recovery
+Graphite,2.688,0.853,1,Confirm paper basis
+Carbon black,0.1024,0.0,1,No recovery data
+"Electrolyte, binder, separator, other",2.0793,0.0,0,No recovery data
